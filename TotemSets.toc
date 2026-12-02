@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: TotemSets
+## Notes: Shows all three shaman totem sets (Elements, Ancestors, Spirits) at once. /tsets
+## Author: Tim
+## Version: 1.1.0
+## SavedVariables: TotemSetsDB
+## IconTexture: Interface\AddOns\TotemSets\TotemSets.tga
+
+TotemSets.lua
